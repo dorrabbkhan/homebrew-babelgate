@@ -7,28 +7,28 @@
 class Babelgate < Formula
   desc "Proxy that translates between LLM API formats — run Claude Code, Codex or Gemini CLI on any model"
   homepage "https://github.com/dorrabbkhan/babelgate"
-  version "1.6.0-rc.1"
+  version "1.6.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/dorrabbkhan/babelgate/releases/download/v1.6.0-rc.1/babelgate-1.6.0-rc.1-darwin-arm64.tar.gz"
-      sha256 "a6502e79b013b338c2f6a1b94d1cfed49e14bd9fcbbfcd31c080863c5a0b1c4f"
+      url "https://github.com/dorrabbkhan/babelgate/releases/download/v1.6.0/babelgate-1.6.0-darwin-arm64.tar.gz"
+      sha256 "9708fcaa79be5c61a67b50beb7f7346a45aad003a1d3d2706cf36fadb50703e7"
     end
     on_intel do
-      url "https://github.com/dorrabbkhan/babelgate/releases/download/v1.6.0-rc.1/babelgate-1.6.0-rc.1-darwin-x64.tar.gz"
-      sha256 "bddfb7af462b6690393f1753849254a835095b42cbe48ddde6c512bf558af33b"
+      url "https://github.com/dorrabbkhan/babelgate/releases/download/v1.6.0/babelgate-1.6.0-darwin-x64.tar.gz"
+      sha256 "3179d40173395a7707d535721f3344d737e99bd01c81f7abdeffd1344d0b2205"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/dorrabbkhan/babelgate/releases/download/v1.6.0-rc.1/babelgate-1.6.0-rc.1-linux-x64.tar.gz"
-      sha256 "74c4c9e1f7b488c9fafe50bc177586c45db7bc873563eaaf28fcd52bde4d96c1"
+      url "https://github.com/dorrabbkhan/babelgate/releases/download/v1.6.0/babelgate-1.6.0-linux-x64.tar.gz"
+      sha256 "1e81a1a50e079f71baa73bc42d229a3d9c7a27f692469c0eb91ddd115e815ff6"
     end
     on_arm do
-      url "https://github.com/dorrabbkhan/babelgate/releases/download/v1.6.0-rc.1/babelgate-1.6.0-rc.1-linux-arm64.tar.gz"
-      sha256 "b9978acbc6cb231fb629934617e09b0de124d771d4b7a04dbe4530786aecb763"
+      url "https://github.com/dorrabbkhan/babelgate/releases/download/v1.6.0/babelgate-1.6.0-linux-arm64.tar.gz"
+      sha256 "ca741a7ca408a58a3ae06cef7e3028daa13e49bd2124d14188683507778498ea"
     end
   end
 
